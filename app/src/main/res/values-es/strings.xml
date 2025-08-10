@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">El Concurso</string>
+    <string name="btn_score">Sumar +1</string>
+    <string name="btn_steal">Quitar -1</string>
+    <string name="btn_reset">Reiniciar</string>
+    <string name="score_value_cd">Valor actual del marcador</string>
+</resources>

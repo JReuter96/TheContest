@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">TheContest</string>
+    <string name="btn_score">Score +1</string>
+    <string name="btn_steal">Steal -1</string>
+    <string name="btn_reset">Reset</string>
+    <string name="score_value_cd">Current score value</string>
+</resources>
